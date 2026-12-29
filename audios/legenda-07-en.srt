@@ -19,185 +19,165 @@ His pickaxe is netherite.
 Yours is stone.
 
 6
-00:00:07,400 --> 00:00:08,950
-Anything goes, and he already
+00:00:07,400 --> 00:00:09,561
+Anything goes, and he already started.
 
 7
-00:00:08,960 --> 00:00:09,561
-started.
-
-8
 00:00:09,571 --> 00:00:10,788
 First idea: TNT.
 
-9
+8
 00:00:10,798 --> 00:00:12,062
 It makes a huge noise...
 
-10
+9
 00:00:12,072 --> 00:00:13,471
 and clears about three blocks.
 
-11
+10
 00:00:13,481 --> 00:00:14,873
 He's already twenty down.
 
-12
+11
 00:00:14,883 --> 00:00:16,153
 So you pour a bucket of water
 
-13
+12
 00:00:16,163 --> 00:00:17,021
 down his hole.
 
-14
+13
 00:00:17,031 --> 00:00:18,035
 With his head underwater,
 
-15
+14
 00:00:18,045 --> 00:00:19,676
 he mines five times slower.
 
-16
+15
 00:00:19,686 --> 00:00:20,743
 But he puts a block over his
 
-17
+16
 00:00:20,753 --> 00:00:22,251
 head, and the water stops.
 
-18
+17
 00:00:22,261 --> 00:00:23,878
 You drop sand. Nothing,
 
-19
+18
 00:00:23,888 --> 00:00:25,233
 the block holds it all.
 
-20
+19
 00:00:25,243 --> 00:00:26,528
 But wait: with that lid on,
 
-21
+20
 00:00:26,538 --> 00:00:27,850
 he can't see you either.
 
-22
+21
 00:00:27,860 --> 00:00:28,983
 So leave your hole and let him
 
-23
+22
 00:00:28,993 --> 00:00:30,094
 dig for you.
 
-24
+23
 00:00:30,217 --> 00:00:31,527
 Down there stone turns into
 
-25
+24
 00:00:31,537 --> 00:00:33,087
 deepslate, twice as hard.
 
-26
-00:00:33,097 --> 00:00:34,514
+25
+00:00:33,097 --> 00:00:34,513
 Even netherite struggles.
 
-27
+26
 00:00:34,523 --> 00:00:35,553
 Then you clear the sand,
 
-28
-00:00:35,563 --> 00:00:36,514
+27
+00:00:35,563 --> 00:00:36,513
 scoop up the water,
 
-29
-00:00:36,523 --> 00:00:37,474
+28
+00:00:36,523 --> 00:00:37,473
 break the lid...
 
-30
-00:00:37,483 --> 00:00:38,209
+29
+00:00:37,483 --> 00:00:38,208
 and jump.
 
+30
+00:00:38,218 --> 00:00:40,197
+Over a hundred blocks of free fall.
+
 31
-00:00:38,218 --> 00:00:39,889
-Over a hundred blocks of free
-
-32
-00:00:39,898 --> 00:00:40,197
-fall.
-
-33
 00:00:40,207 --> 00:00:41,051
 At the last second,
 
-34
+32
 00:00:41,061 --> 00:00:42,266
 you put the water back.
 
-35
+33
 00:00:42,276 --> 00:00:43,839
 You land right on top of him.
 
-36
+34
 00:00:43,849 --> 00:00:44,959
 Just one block left for both
 
-37
+35
 00:00:44,969 --> 00:00:45,522
 of you.
 
-38
+36
 00:00:45,532 --> 00:00:46,370
 And in this water,
 
-39
+37
 00:00:46,380 --> 00:00:47,756
 you both mine slowly.
 
-40
-00:00:47,766 --> 00:00:49,409
-Not both. Your helmet has Aqua
+38
+00:00:47,766 --> 00:00:50,373
+Not both. Your helmet has Aqua Affinity.
 
-41
-00:00:49,419 --> 00:00:50,373
-Affinity.
-
-42
+39
 00:00:50,383 --> 00:00:51,973
 Underwater, your stone pickaxe
 
-43
+40
 00:00:51,983 --> 00:00:53,440
 beats his netherite one.
 
-44
-00:00:53,686 --> 00:00:54,916
-Bedrock! The diamonds are
+41
+00:00:53,686 --> 00:00:55,756
+Bedrock! The diamonds are yours.
 
-45
-00:00:54,926 --> 00:00:55,756
-yours.
+42
+00:00:55,766 --> 00:00:57,573
+But Nando brought an empty bucket.
 
-46
-00:00:55,766 --> 00:00:57,056
-But Nando brought an empty
-
-47
-00:00:57,126 --> 00:00:57,573
-bucket.
-
-48
+43
 00:00:57,583 --> 00:00:58,480
 He takes the water,
 
-49
+44
 00:00:58,490 --> 00:00:59,960
 swims up it... and leaves you
 
-50
+45
 00:00:59,970 --> 00:01:00,860
 down there.
 
-51
+46
 00:01:01,219 --> 00:01:02,829
 So, who won this one?

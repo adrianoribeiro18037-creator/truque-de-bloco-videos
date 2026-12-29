@@ -1,199 +1,163 @@
 1
-00:00:00,060 --> 00:00:01,250
-You fell from the TOP of the
+00:00:00,060 --> 00:00:01,990
+You fell from the TOP of the world.
 
 2
-00:00:01,260 --> 00:00:01,990
-world.
+00:00:02,110 --> 00:00:04,000
+Two hundred and fifty-six blocks.
 
 3
-00:00:02,110 --> 00:00:03,300
-Two hundred and fifty-six
+00:00:04,430 --> 00:00:06,540
+You have five seconds not to die.
 
 4
-00:00:03,310 --> 00:00:04,000
-blocks.
-
-5
-00:00:04,430 --> 00:00:05,980
-You have five seconds not to
-
-6
-00:00:05,990 --> 00:00:06,540
-die.
-
-7
 00:00:06,550 --> 00:00:08,054
 First idea: a hay bale.
 
-8
-00:00:08,463 --> 00:00:09,620
-It cuts eighty percent of the
+5
+00:00:08,463 --> 00:00:10,207
+It cuts eighty percent of the damage.
 
-9
-00:00:09,650 --> 00:00:10,207
-damage.
-
-10
+6
 00:00:10,410 --> 00:00:11,680
 But that still leaves fifty...
 
-11
-00:00:11,690 --> 00:00:12,427
-and you only have twenty
+7
+00:00:11,690 --> 00:00:13,087
+and you only have twenty health.
 
-12
-00:00:12,437 --> 00:00:13,087
-health.
-
-13
+8
 00:00:13,630 --> 00:00:14,347
 Rewind.
 
-14
+9
 00:00:14,543 --> 00:00:16,260
 Slime block. Zero damage!
 
-15
+10
 00:00:16,597 --> 00:00:17,787
 But it throws you fifty blocks
 
-16
+11
 00:00:17,797 --> 00:00:18,634
 back up.
 
-17
+12
 00:00:18,934 --> 00:00:19,871
 And on the second fall,
 
-18
+13
 00:00:19,881 --> 00:00:21,371
 there's no slime below.
 
-19
+14
 00:00:21,976 --> 00:00:22,901
 Rewind again.
 
-20
+15
 00:00:22,911 --> 00:00:24,021
 Water bucket. Place it in
 
-21
+16
 00:00:24,031 --> 00:00:25,361
 time, and you're saved.
 
-22
+17
 00:00:25,770 --> 00:00:27,140
 Everybody knows that one.
 
-23
-00:00:27,190 --> 00:00:28,192
-But now you're falling in the
+18
+00:00:27,190 --> 00:00:28,972
+But now you're falling in the Nether.
 
-24
-00:00:28,202 --> 00:00:28,972
-Nether.
-
-25
+19
 00:00:29,390 --> 00:00:30,700
 Water evaporates instantly
 
-26
+20
 00:00:30,710 --> 00:00:31,963
 there. Now what?
 
-27
+21
 00:00:31,973 --> 00:00:33,003
 That's when you use the bucket
 
-28
+22
 00:00:33,013 --> 00:00:34,363
 almost nobody uses:
 
-29
+23
 00:00:34,373 --> 00:00:35,378
 powder snow.
 
-30
-00:00:35,388 --> 00:00:36,458
-Fall into it, and you lose
+24
+00:00:35,388 --> 00:00:37,133
+Fall into it, and you lose nothing.
 
-31
-00:00:36,468 --> 00:00:37,133
-nothing.
-
-32
+25
 00:00:37,143 --> 00:00:38,280
 It cancels any fall,
 
-33
-00:00:38,290 --> 00:00:39,240
-and it even works in the
+26
+00:00:38,290 --> 00:00:39,947
+and it even works in the Nether.
 
-34
-00:00:39,250 --> 00:00:39,947
-Nether.
-
-35
+27
 00:00:39,957 --> 00:00:41,140
 And it's easy to get.
 
-36
+28
 00:00:41,270 --> 00:00:42,003
 Leave a cauldron out in the
 
-37
+29
 00:00:42,013 --> 00:00:43,310
 snow, wait until it's full,
 
-38
-00:00:43,320 --> 00:00:44,403
-and scoop it up with an empty
+30
+00:00:43,320 --> 00:00:45,143
+and scoop it up with an empty bucket.
 
-39
-00:00:44,413 --> 00:00:45,143
-bucket.
-
-40
+31
 00:00:45,730 --> 00:00:46,720
 No bucket at all?
 
-41
+32
 00:00:46,730 --> 00:00:47,660
 Ender pearl.
 
-42
+33
 00:00:47,890 --> 00:00:48,840
 Throw it at the ground before
 
-43
+34
 00:00:48,850 --> 00:00:50,120
 you hit, and you only lose two
 
-44
+35
 00:00:50,130 --> 00:00:51,340
 and a half hearts.
 
-45
+36
 00:00:51,621 --> 00:00:53,426
 And Nando? He saw all this,
 
-46
+37
 00:00:53,436 --> 00:00:54,146
 grabbed a bucket,
 
-47
+38
 00:00:54,156 --> 00:00:55,306
 and jumped from the top of the
 
-48
+39
 00:00:55,316 --> 00:00:57,089
 world. So confident.
 
-49
+40
 00:00:57,099 --> 00:00:59,000
 Except it was the lava bucket.
 
-50
+41
 00:00:59,010 --> 00:01:00,860
 Nando... no.

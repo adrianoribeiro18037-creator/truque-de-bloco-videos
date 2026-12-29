@@ -51,165 +51,153 @@ bloque roto... y un portal.
 Fue por el Nether.
 
 14
-00:00:16,129 --> 00:00:17,879
-Mil bloques allí son ocho mil
+00:00:16,129 --> 00:00:18,454
+Mil bloques allí son ocho mil aquí.
 
 15
-00:00:17,889 --> 00:00:18,454
-aquí.
-
-16
 00:00:18,464 --> 00:00:19,894
 Sales... y el rastro acaba en
 
-17
+16
 00:00:19,904 --> 00:00:20,709
 el mar.
 
-18
+17
 00:00:20,719 --> 00:00:21,696
 Se fue en barco.
 
-19
+18
 00:00:21,706 --> 00:00:22,843
 Sin huellas.
 
-20
+19
 00:00:23,023 --> 00:00:24,709
 Ya nadie puede seguirlo.
 
-21
+20
 00:00:24,719 --> 00:00:25,962
 Así que deja de correr y
 
-22
+21
 00:00:25,972 --> 00:00:26,937
 vuelve a casa.
 
-23
+22
 00:00:26,947 --> 00:00:27,657
 ¿Viste el pozo,
 
-24
+23
 00:00:27,667 --> 00:00:28,783
 al lado del cofre?
 
-25
+24
 00:00:28,793 --> 00:00:30,090
 La semana pasada tiró ahí una
 
-26
+25
 00:00:30,100 --> 00:00:30,863
 perla de Ender,
 
-27
+26
 00:00:30,873 --> 00:00:31,624
 en broma.
 
-28
+27
 00:00:31,634 --> 00:00:32,748
 En el fondo hay arena de
 
-29
+28
 00:00:32,758 --> 00:00:34,317
 almas. Las burbujas sostienen
 
-30
+29
 00:00:34,327 --> 00:00:35,816
 la perla, y ahí sigue.
 
-31
+30
 00:00:35,826 --> 00:00:37,260
 Y la perla teletransporta a su
 
-32
+31
 00:00:37,270 --> 00:00:39,026
 dueño. A cualquier distancia.
 
-33
+32
 00:00:39,036 --> 00:00:40,204
 En cualquier dimensión.
 
-34
+33
 00:00:40,214 --> 00:00:41,831
 Un riesgo: si muere antes,
 
-35
+34
 00:00:41,841 --> 00:00:43,044
 desaparece. ¡Y tiene un
 
-36
+35
 00:00:43,054 --> 00:00:44,131
 creeper detrás!
 
-37
+36
 00:00:44,141 --> 00:00:45,079
 ¡Cierra la trampilla!
 
-38
+37
 00:00:45,089 --> 00:00:45,916
 La perla choca...
 
-39
+38
 00:00:45,926 --> 00:00:46,962
 y el ladrón aparece en tu
 
-40
+39
 00:00:46,972 --> 00:00:48,693
 casa. Con calabaza y todo.
 
-41
+40
 00:00:48,703 --> 00:00:49,556
 Tira otra perla.
 
-42
+41
 00:00:49,566 --> 00:00:51,230
 Pero ya cerraste las paredes.
 
-43
+42
 00:00:51,273 --> 00:00:52,650
 Choca, y él sigue ahí,
 
+43
+00:00:52,660 --> 00:00:54,550
+con dos corazones y medio menos.
+
 44
-00:00:52,660 --> 00:00:53,850
-con dos corazones y medio
-
-45
-00:00:53,860 --> 00:00:54,550
-menos.
-
-46
 00:00:54,632 --> 00:00:56,165
 Se acabó. Devuélvelos.
 
-47
+45
 00:00:56,175 --> 00:00:57,670
 Vacío. Escondió los diamantes
 
-48
+46
 00:00:57,680 --> 00:00:59,096
 en un cofre, lejos.
 
-49
+47
 00:00:59,106 --> 00:01:00,425
 Solo él sabe dónde.
 
-50
+48
 00:01:00,435 --> 00:01:01,111
 Si lo encierras,
 
-51
+49
 00:01:01,121 --> 00:01:02,432
 los diamantes se quedan allá.
 
-52
-00:01:02,442 --> 00:01:03,803
-Si lo sueltas, se escapa otra
+50
+00:01:02,442 --> 00:01:04,274
+Si lo sueltas, se escapa otra vez.
 
-53
-00:01:03,813 --> 00:01:04,274
-vez.
-
-54
+51
 00:01:04,284 --> 00:01:06,223
 Entonces, ¿lo sueltas o no?

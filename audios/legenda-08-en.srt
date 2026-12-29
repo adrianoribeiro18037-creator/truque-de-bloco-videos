@@ -87,129 +87,117 @@ So stop running,
 and go home.
 
 23
-00:00:26,926 --> 00:00:27,956
-Did you notice the well by the
+00:00:26,926 --> 00:00:28,776
+Did you notice the well by the chest?
 
 24
-00:00:27,966 --> 00:00:28,776
-chest?
-
-25
 00:00:28,840 --> 00:00:29,830
 Last week he threw an ender
 
-26
+25
 00:00:29,840 --> 00:00:30,390
 pearl in there,
 
-27
+26
 00:00:30,400 --> 00:00:31,397
 just for fun.
 
-28
+27
 00:00:31,634 --> 00:00:32,711
 There's soul sand at the
 
-29
+28
 00:00:32,741 --> 00:00:33,851
 bottom. The bubbles hold the
 
+29
+00:00:33,861 --> 00:00:35,598
+pearl, and it's still floating.
+
 30
-00:00:33,861 --> 00:00:34,691
-pearl, and it's still
-
-31
-00:00:34,701 --> 00:00:35,598
-floating.
-
-32
 00:00:35,843 --> 00:00:37,120
 And a pearl teleports its
 
-33
-00:00:37,130 --> 00:00:38,800
+31
+00:00:37,130 --> 00:00:38,799
 owner. From any distance.
 
-34
+32
 00:00:38,809 --> 00:00:39,935
 Any dimension.
 
-35
+33
 00:00:39,945 --> 00:00:41,748
 One risk: if he dies first,
 
-36
+34
 00:00:41,758 --> 00:00:43,028
 it's gone. And there's a
 
-37
+35
 00:00:43,038 --> 00:00:44,108
 creeper behind him!
 
-38
+36
 00:00:44,118 --> 00:00:45,014
 Close the trapdoor!
 
-39
+37
 00:00:45,024 --> 00:00:45,894
 The pearl hits...
 
-40
+38
 00:00:45,904 --> 00:00:47,041
 and the thief shows up at your
 
-41
+39
 00:00:47,051 --> 00:00:48,486
 house. Pumpkin and all.
 
-42
+40
 00:00:48,496 --> 00:00:49,616
 He throws another pearl.
 
-43
-00:00:49,626 --> 00:00:50,676
-But you already closed the
+41
+00:00:49,626 --> 00:00:51,270
+But you already closed the walls.
 
-44
-00:00:50,706 --> 00:00:51,270
-walls.
-
-45
+42
 00:00:51,280 --> 00:00:52,830
 It hits, and he's still there,
 
-46
+43
 00:00:52,840 --> 00:00:54,370
 down two and a half hearts.
 
-47
+44
 00:00:54,528 --> 00:00:56,189
 It's over. Give them back.
 
-48
+45
 00:00:56,199 --> 00:00:57,309
 Empty. He hid the diamonds in
 
-49
+46
 00:00:57,319 --> 00:00:58,669
 a chest, far away.
 
-50
+47
 00:00:58,679 --> 00:00:59,975
 Only he knows where.
 
-51
+48
 00:01:00,114 --> 00:01:01,304
 Lock him up, and the diamonds
 
-52
+49
 00:01:01,314 --> 00:01:02,717
 stay there. Let him go,
 
-53
+50
 00:01:02,727 --> 00:01:03,972
 and he runs again.
 
-54
+51
 00:01:04,074 --> 00:01:05,924
 So, do you let him go or not?

@@ -11,213 +11,193 @@ amigo que SIEMPRE lo
 encuentra?
 
 4
-00:00:03,253 --> 00:00:04,390
-Primero, entiérralo en el
+00:00:03,253 --> 00:00:04,965
+Primero, entiérralo en el patio.
 
 5
-00:00:04,400 --> 00:00:04,965
-patio.
-
-6
 00:00:04,975 --> 00:00:06,545
 Solo que olvidaste el pasto.
 
-7
+6
 00:00:06,603 --> 00:00:08,033
 Nando vio la mancha de tierra,
 
-8
+7
 00:00:08,043 --> 00:00:10,384
 cavó, y adiós, diamantes.
 
-9
+8
 00:00:10,565 --> 00:00:11,715
 Entonces escóndelo bajo la
 
-10
+9
 00:00:11,725 --> 00:00:13,275
 piedra, cinco bloques abajo,
 
-11
+10
 00:00:13,285 --> 00:00:14,494
 sin dejar rastro.
 
-12
+11
 00:00:14,504 --> 00:00:15,602
 Imposible, ¿no?
 
+12
+00:00:15,612 --> 00:00:17,564
+Solo que él se para justo encima...
+
 13
-00:00:15,612 --> 00:00:16,962
-Solo que él se para justo
-
-14
-00:00:16,972 --> 00:00:17,564
-encima...
-
-15
 00:00:17,574 --> 00:00:19,383
 y cava directo hasta el cofre.
 
-16
+14
 00:00:19,393 --> 00:00:20,512
 Mira su pantalla.
 
-17
+15
 00:00:20,522 --> 00:00:21,567
 F tres y uno.
 
-18
+16
 00:00:21,577 --> 00:00:22,727
 Este gráfico muestra lo que el
 
-19
+17
 00:00:22,737 --> 00:00:24,127
 juego dibuja, y la porción de
 
-20
+18
 00:00:24,137 --> 00:00:25,207
 los cofres aparece hasta
 
-21
+19
 00:00:25,217 --> 00:00:26,542
 detrás de la piedra.
 
-22
+20
 00:00:26,552 --> 00:00:27,742
 Entonces cambia el cofre por
 
-23
+21
 00:00:27,752 --> 00:00:28,477
 un barril.
 
-24
+22
 00:00:28,487 --> 00:00:29,277
 Guarda lo mismo,
 
-25
+23
 00:00:29,287 --> 00:00:30,820
 y no sale en el gráfico.
 
-26
+24
 00:00:30,830 --> 00:00:32,500
 Nando busca y busca...
 
-27
+25
 00:00:32,510 --> 00:00:33,411
 y nada.
 
-28
+26
 00:00:33,440 --> 00:00:34,885
 Entonces abres el barril.
 
-29
+27
 00:00:34,895 --> 00:00:36,320
 Y él viene corriendo.
 
-30
+28
 00:00:36,330 --> 00:00:37,680
 ¿Cómo? Activó los subtítulos
 
-31
+29
 00:00:37,690 --> 00:00:38,388
 de sonido.
 
-32
+30
 00:00:38,398 --> 00:00:39,175
 Barril se abre,
 
-33
-00:00:39,185 --> 00:00:40,775
-y una flechita apunta al lado
+31
+00:00:39,185 --> 00:00:41,486
+y una flechita apunta al lado correcto.
 
-34
-00:00:40,785 --> 00:00:41,486
-correcto.
-
-35
+32
 00:00:41,611 --> 00:00:42,721
 Entonces baja el barril a
 
-36
+33
 00:00:42,731 --> 00:00:43,868
 diecisiete bloques.
 
-37
+34
 00:00:43,878 --> 00:00:44,881
 El sonido solo llega a
 
-38
+35
 00:00:44,891 --> 00:00:45,763
 dieciséis.
 
-39
+36
 00:00:45,773 --> 00:00:47,283
 Pasa justo por encima...
 
-40
+37
 00:00:47,293 --> 00:00:48,617
 y no aparece nada.
 
-41
+38
 00:00:48,740 --> 00:00:49,857
 Pero ahora ve tu nombre,
 
-42
+39
 00:00:49,867 --> 00:00:51,357
 a través de la piedra.
 
-43
+40
 00:00:51,723 --> 00:00:52,833
 Entonces agáchate.
 
-44
+41
 00:00:52,843 --> 00:00:54,273
 Agachado, tu nombre se oculta
 
-45
+42
 00:00:54,283 --> 00:00:55,328
 tras los bloques.
 
-46
+43
 00:00:55,338 --> 00:00:56,688
 Sin mancha, sin gráfico,
 
-47
+44
 00:00:56,698 --> 00:00:58,208
 sin sonido, sin nombre.
 
-48
+45
 00:00:58,218 --> 00:00:59,999
 Este no lo encuentra nadie.
 
-49
+46
 00:01:00,023 --> 00:01:00,813
 Al día siguiente,
 
-50
+47
 00:01:00,823 --> 00:01:01,881
 abres el barril.
 
-51
+48
 00:01:02,050 --> 00:01:03,560
 Vacío. Solo hay un papel:
 
-52
-00:01:03,570 --> 00:01:04,813
-¡Gracias! Firmado,
+49
+00:01:03,570 --> 00:01:05,587
+¡Gracias! Firmado, Nando.
 
-53
-00:01:04,823 --> 00:01:05,587
-Nando.
-
-54
+50
 00:01:05,935 --> 00:01:06,945
 ¿Cómo lo encontró?
 
-55
-00:01:06,955 --> 00:01:08,172
-La respuesta está en este
-
-56
-00:01:08,182 --> 00:01:08,912
-video.
+51
+00:01:06,955 --> 00:01:08,912
+La respuesta está en este video.

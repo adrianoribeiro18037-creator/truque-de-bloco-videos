@@ -11,185 +11,165 @@ against a backpack of food.
 Who wins this fight?
 
 4
-00:00:05,537 --> 00:00:06,807
-Nando bet his chest that he
+00:00:05,537 --> 00:00:07,467
+Nando bet his chest that he does.
 
 5
-00:00:06,817 --> 00:00:07,467
-does.
-
-6
 00:00:07,510 --> 00:00:08,553
 There's only one rule:
 
-7
+6
 00:00:08,563 --> 00:00:10,386
 you can't use any weapon.
 
+7
+00:00:10,934 --> 00:00:12,500
+He charges at you with his sword.
+
 8
-00:00:10,934 --> 00:00:11,857
-He charges at you with his
-
-9
-00:00:11,867 --> 00:00:12,500
-sword.
-
-10
 00:00:12,510 --> 00:00:13,487
 You bite a chorus fruit,
 
-11
+9
 00:00:13,497 --> 00:00:15,133
 and pop up on the other side.
 
-12
-00:00:15,477 --> 00:00:16,820
-He runs again. You bite
+10
+00:00:15,477 --> 00:00:17,500
+He runs again. You bite another.
 
-13
-00:00:16,890 --> 00:00:17,500
-another.
-
-14
+11
 00:00:17,661 --> 00:00:18,411
 It looks like you're just
 
-15
+12
 00:00:18,421 --> 00:00:19,266
 running away.
 
-16
+13
 00:00:19,276 --> 00:00:20,813
 But running makes you hungry,
 
-17
+14
 00:00:20,823 --> 00:00:22,428
 and you have all the food.
 
-18
+15
 00:00:22,438 --> 00:00:23,561
 With three drumsticks left on
 
-19
-00:00:23,571 --> 00:00:24,721
-the bar, he can't sprint
+16
+00:00:23,571 --> 00:00:25,520
+the bar, he can't sprint anymore.
 
-20
-00:00:24,731 --> 00:00:25,520
-anymore.
+17
+00:00:25,530 --> 00:00:27,258
+And his health won't come back either.
 
-21
-00:00:25,530 --> 00:00:26,507
-And his health won't come back
-
-22
-00:00:26,517 --> 00:00:27,258
-either.
-
-23
+18
 00:00:27,273 --> 00:00:28,343
 Then you plant sweet berries
 
-24
+19
 00:00:28,353 --> 00:00:29,243
 in his way.
 
-25
+20
 00:00:29,310 --> 00:00:30,660
 The sprout has no thorns yet,
 
-26
+21
 00:00:30,670 --> 00:00:32,293
 but it already slows him down.
 
-27
+22
 00:00:32,303 --> 00:00:33,307
 But with that armor,
 
-28
+23
 00:00:33,317 --> 00:00:34,586
 almost nothing hurts.
 
-29
+24
 00:00:35,189 --> 00:00:36,299
 So leave a snack on the
 
-30
+25
 00:00:36,309 --> 00:00:37,594
 ground. A pufferfish.
 
-31
+26
 00:00:37,604 --> 00:00:38,794
 That hungry, he eats it
 
-32
+27
 00:00:38,804 --> 00:00:40,021
 without even looking.
 
-33
+28
 00:00:40,132 --> 00:00:41,695
 Poison, for a whole minute.
 
-34
+29
 00:00:41,705 --> 00:00:43,475
 And armor doesn't stop poison.
 
-35
+30
 00:00:43,717 --> 00:00:44,480
 His health drops...
 
-36
+31
 00:00:44,490 --> 00:00:46,107
 and stops at half a heart.
 
-37
+32
 00:00:46,117 --> 00:00:47,547
 Poison never kills.
 
-38
+33
 00:00:48,153 --> 00:00:49,076
 Just one more hit,
 
-39
+34
 00:00:49,086 --> 00:00:50,658
 and you have no sword.
 
-40
+35
 00:00:50,963 --> 00:00:52,468
 But look what grew behind him.
 
-41
+36
 00:00:52,657 --> 00:00:53,942
 Now it has thorns.
 
-42
+37
 00:00:53,952 --> 00:00:55,515
 One step, another step...
 
-43
+38
 00:00:55,525 --> 00:00:56,463
 and he's done.
 
-44
+39
 00:00:56,473 --> 00:00:57,695
 The chest is yours.
 
-45
+40
 00:00:57,705 --> 00:00:58,735
 Then Nando comes back,
 
-46
+41
 00:00:58,745 --> 00:01:00,015
 with nothing, and asks you for
 
-47
+42
 00:01:00,025 --> 00:01:00,819
 some bread.
 
-48
+43
 00:01:00,829 --> 00:01:01,683
 Do you give it to him,
 
-49
+44
 00:01:01,693 --> 00:01:02,450
 or not?

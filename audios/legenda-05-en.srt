@@ -3,225 +3,181 @@
 How do you hide a chest from
 
 2
-00:00:01,163 --> 00:00:02,713
-the friend who ALWAYS finds
+00:00:01,163 --> 00:00:03,293
+the friend who ALWAYS finds it?
 
 3
-00:00:02,723 --> 00:00:03,293
-it?
-
-4
 00:00:03,350 --> 00:00:04,813
 First, bury it in the yard.
 
+4
+00:00:04,990 --> 00:00:06,633
+But you forgot about the grass.
+
 5
-00:00:04,990 --> 00:00:06,020
-But you forgot about the
-
-6
-00:00:06,030 --> 00:00:06,633
-grass.
-
-7
 00:00:06,643 --> 00:00:07,913
 Nando saw the patch of dirt,
 
-8
-00:00:07,923 --> 00:00:09,353
-dug it up, and goodbye,
+6
+00:00:07,923 --> 00:00:10,344
+dug it up, and goodbye, diamonds.
 
-9
-00:00:09,363 --> 00:00:10,344
-diamonds.
-
-10
+7
 00:00:10,565 --> 00:00:11,675
 So hide it under stone,
 
-11
+8
 00:00:11,685 --> 00:00:12,475
 five blocks down,
 
-12
+9
 00:00:12,485 --> 00:00:13,735
 without a trace.
 
-13
+10
 00:00:14,480 --> 00:00:15,645
 Impossible, right?
 
-14
+11
 00:00:15,655 --> 00:00:16,912
 Except he stops right on top
 
-15
+12
 00:00:16,922 --> 00:00:17,367
 of it...
 
-16
-00:00:17,377 --> 00:00:18,767
-and digs straight down to the
+13
+00:00:17,377 --> 00:00:19,262
+and digs straight down to the chest.
 
-17
-00:00:18,777 --> 00:00:19,262
-chest.
-
-18
+14
 00:00:19,272 --> 00:00:20,382
 Look at his screen.
 
-19
+15
 00:00:20,392 --> 00:00:21,624
 F three plus one.
 
-20
+16
 00:00:21,634 --> 00:00:22,637
 This chart shows what the game
 
-21
+17
 00:00:22,647 --> 00:00:23,677
 is drawing, and the chest
 
-22
-00:00:23,687 --> 00:00:25,137
-slice shows up even through
+18
+00:00:23,687 --> 00:00:25,877
+slice shows up even through stone.
 
-23
-00:00:25,247 --> 00:00:25,877
-stone.
+19
+00:00:26,430 --> 00:00:28,087
+So swap the chest for a barrel.
 
-24
-00:00:26,430 --> 00:00:27,427
-So swap the chest for a
-
-25
-00:00:27,437 --> 00:00:28,087
-barrel.
-
-26
+20
 00:00:28,223 --> 00:00:29,013
 It holds the same,
 
-27
-00:00:29,023 --> 00:00:30,100
-and it doesn't show on the
+21
+00:00:29,023 --> 00:00:30,687
+and it doesn't show on the chart.
 
-28
-00:00:30,130 --> 00:00:30,687
-chart.
-
-29
+22
 00:00:30,823 --> 00:00:32,440
 Nando looks and looks...
 
-30
+23
 00:00:32,450 --> 00:00:33,380
 nothing.
 
-31
+24
 00:00:33,630 --> 00:00:34,853
 Then you open the barrel.
 
-32
+25
 00:00:34,863 --> 00:00:36,023
 And he comes running.
 
-33
+26
 00:00:36,033 --> 00:00:37,543
 How? He turned on sound
 
-34
+27
 00:00:37,553 --> 00:00:38,385
 subtitles.
 
-35
+28
 00:00:38,395 --> 00:00:39,478
 Barrel opens, and a little
 
-36
-00:00:39,488 --> 00:00:40,438
-arrow points to the right
+29
+00:00:39,488 --> 00:00:41,278
+arrow points to the right side.
 
-37
-00:00:40,448 --> 00:00:41,278
-side.
-
-38
+30
 00:00:41,637 --> 00:00:42,607
 So move the barrel down to
 
-39
+31
 00:00:42,617 --> 00:00:43,620
 seventeen blocks.
 
-40
-00:00:43,630 --> 00:00:44,567
-The sound only reaches
+32
+00:00:43,630 --> 00:00:45,467
+The sound only reaches sixteen.
 
-41
-00:00:44,577 --> 00:00:45,467
-sixteen.
-
-42
+33
 00:00:45,780 --> 00:00:47,050
 He walks right over it...
 
-43
+34
 00:00:47,060 --> 00:00:48,443
 and nothing shows up.
 
-44
+35
 00:00:48,767 --> 00:00:49,917
 But now he sees your name,
 
-45
+36
 00:00:49,927 --> 00:00:51,083
 through the stone.
 
-46
+37
 00:00:51,844 --> 00:00:53,274
 So crouch. When you crouch,
 
-47
+38
 00:00:53,284 --> 00:00:55,040
 your name hides behind blocks.
 
-48
+39
 00:00:55,313 --> 00:00:56,356
 No patch, no chart,
 
-49
+40
 00:00:56,366 --> 00:00:57,876
 no sound, no name.
 
-50
+41
 00:00:57,886 --> 00:00:59,427
 Nobody finds this one.
 
-51
-00:01:00,023 --> 00:01:01,094
-The next day, you open the
+42
+00:01:00,023 --> 00:01:01,802
+The next day, you open the barrel.
 
-52
-00:01:01,104 --> 00:01:01,802
-barrel.
-
-53
+43
 00:01:02,050 --> 00:01:03,346
 Empty. Just a note:
 
-54
-00:01:03,356 --> 00:01:03,986
-Thanks! Signed,
+44
+00:01:03,356 --> 00:01:04,843
+Thanks! Signed, Nando.
 
-55
-00:01:03,996 --> 00:01:04,843
-Nando.
-
-56
+45
 00:01:05,962 --> 00:01:06,912
 How did he find it?
 
-57
+46
 00:01:06,922 --> 00:01:08,719
 The answer is in this video.

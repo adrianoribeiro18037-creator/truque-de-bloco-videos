@@ -3,205 +3,181 @@
 Si alguien te roba el cofre,
 
 2
-00:00:01,420 --> 00:00:02,370
-ya tienes armadura de
+00:00:01,420 --> 00:00:03,230
+ya tienes armadura de DIAMANTE.
 
 3
-00:00:02,380 --> 00:00:03,230
-DIAMANTE.
-
-4
 00:00:03,634 --> 00:00:04,745
 La suya.
 
-5
+4
 00:00:04,755 --> 00:00:06,038
 Nando encontró un cofre solo
 
-6
+5
 00:00:06,048 --> 00:00:07,365
 en medio del bosque.
 
-7
+6
 00:00:07,423 --> 00:00:08,607
 Ni sospechó.
 
+7
+00:00:08,617 --> 00:00:10,720
+Solo que este es un cofre trampa.
+
 8
-00:00:08,617 --> 00:00:09,887
-Solo que este es un cofre
-
-9
-00:00:09,897 --> 00:00:10,720
-trampa.
-
-10
 00:00:10,730 --> 00:00:11,440
 Mientras alguien lo tiene
 
-11
-00:00:11,450 --> 00:00:12,600
-abierto, suelta señal de
+9
+00:00:11,450 --> 00:00:13,470
+abierto, suelta señal de redstone.
 
-12
-00:00:12,610 --> 00:00:13,470
-redstone.
-
-13
+10
 00:00:13,760 --> 00:00:15,093
 Debajo del cofre va un bloque,
 
-14
+11
 00:00:15,103 --> 00:00:16,107
 y al lado del bloque,
 
-15
+12
 00:00:16,117 --> 00:00:17,660
 una antorcha de redstone.
 
-16
+13
 00:00:17,950 --> 00:00:18,860
 La antorcha mantiene los
 
-17
+14
 00:00:18,870 --> 00:00:20,420
 pistones pegajosos extendidos,
 
-18
+15
 00:00:20,430 --> 00:00:21,887
 y ellos son el suelo.
 
-19
+16
 00:00:21,899 --> 00:00:22,822
 Abrió el cofre...
 
-20
+17
 00:00:22,832 --> 00:00:23,809
 la antorcha se apaga,
 
-21
+18
 00:00:23,819 --> 00:00:24,689
 el pistón vuelve,
 
-22
+19
 00:00:24,699 --> 00:00:26,339
 y el suelo se va con él.
 
-23
-00:00:26,510 --> 00:00:27,610
-Solo que Nando va todo de
+20
+00:00:26,510 --> 00:00:28,530
+Solo que Nando va todo de diamante.
 
-24
-00:00:27,620 --> 00:00:28,530
-diamante.
-
-25
+21
 00:00:28,540 --> 00:00:30,065
 ¿Le sirve? Para nada.
 
-26
+22
 00:00:30,075 --> 00:00:31,345
 La armadura no reduce el daño
 
-27
+23
 00:00:31,355 --> 00:00:32,133
 de caída.
 
-28
+24
 00:00:32,143 --> 00:00:32,960
 Sin encantamientos,
 
-29
+25
 00:00:32,970 --> 00:00:34,860
 veintitrés bloques ya matan.
 
-30
+26
 00:00:34,950 --> 00:00:35,980
 Pero con Caída de Pluma
 
-31
+27
 00:00:35,990 --> 00:00:37,473
 cuatro, aguanta hasta cuarenta
 
-32
+28
 00:00:37,483 --> 00:00:38,200
 y uno.
 
-33
-00:00:38,620 --> 00:00:39,770
-Entonces cava cuarenta y
+29
+00:00:38,620 --> 00:00:40,215
+Entonces cava cuarenta y cinco.
 
-34
-00:00:39,780 --> 00:00:40,215
-cinco.
-
-35
+30
 00:00:40,225 --> 00:00:41,505
 Pero si todo cae al fondo,
 
-36
+31
 00:00:41,515 --> 00:00:43,005
 tienes que bajar a buscarlo.
 
-37
+32
 00:00:43,350 --> 00:00:44,380
 Así que llena el fondo de
 
-38
+33
 00:00:44,390 --> 00:00:46,219
 tolvas, conectadas a un cofre.
 
-39
+34
 00:00:46,229 --> 00:00:47,086
 Casco, pechera,
 
-40
+35
 00:00:47,096 --> 00:00:48,773
 pantalones, botas...
 
-41
+36
 00:00:49,143 --> 00:00:50,387
 todo bien guardado.
 
-42
+37
 00:00:50,403 --> 00:00:51,533
 ¿Y un ladrón listo?
 
-43
+38
 00:00:51,543 --> 00:00:52,253
 Mira el cierre.
 
-44
+39
 00:00:52,263 --> 00:00:53,953
 En este cofre es rojizo.
 
-45
-00:00:54,243 --> 00:00:55,246
-Así que déjalo en un rincón
+40
+00:00:54,243 --> 00:00:55,901
+Así que déjalo en un rincón oscuro.
 
-46
-00:00:55,256 --> 00:00:55,901
-oscuro.
-
-47
+41
 00:00:55,911 --> 00:00:57,642
 Nando vino a robar un cofre...
 
-48
+42
 00:00:57,662 --> 00:00:58,882
 y dejó la ropa.
 
-49
+43
 00:00:58,987 --> 00:01:00,907
 ¿Y Nando? Reapareció sin nada,
 
-50
+44
 00:01:00,917 --> 00:01:02,107
 vio otro cofre solo...
 
-51
+45
 00:01:02,117 --> 00:01:03,498
 y salió corriendo.
 
-52
+46
 00:01:03,925 --> 00:01:05,695
 Nando... no.

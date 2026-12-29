@@ -51,145 +51,121 @@ Make about twenty,
 because beds don't stack.
 
 14
-00:00:18,110 --> 00:00:19,003
-Now take them all to the
+00:00:18,110 --> 00:00:19,740
+Now take them all to the Nether.
 
 15
-00:00:19,013 --> 00:00:19,740
-Nether.
-
-16
 00:00:19,750 --> 00:00:21,800
 Except... nobody sleeps there.
 
-17
+16
 00:00:22,049 --> 00:00:23,681
 Beds explode in the Nether.
 
-18
+17
 00:00:23,691 --> 00:00:25,094
 Harder than TNT.
 
+18
+00:00:25,412 --> 00:00:27,018
+And that's exactly what you want.
+
 19
-00:00:25,412 --> 00:00:26,445
-And that's exactly what you
-
-20
-00:00:26,455 --> 00:00:27,018
-want.
-
-21
 00:00:27,028 --> 00:00:28,081
 Go down to level sixteen,
 
-22
-00:00:28,091 --> 00:00:29,001
-where there's more ancient
+20
+00:00:28,091 --> 00:00:29,941
+where there's more ancient debris.
 
-23
-00:00:29,011 --> 00:00:29,941
-debris.
-
-24
+21
 00:00:30,270 --> 00:00:31,540
 Place the bed, leave one block
 
-25
+22
 00:00:31,550 --> 00:00:32,607
 between you and it...
 
-26
+23
 00:00:32,617 --> 00:00:33,560
 and click.
 
-27
+24
 00:00:34,060 --> 00:00:35,383
 Boom. The rock is gone,
 
-28
+25
 00:00:35,393 --> 00:00:36,370
 and the debris stays,
 
-29
+26
 00:00:36,380 --> 00:00:37,810
 because not even an explosion
 
-30
+27
 00:00:37,820 --> 00:00:38,645
 breaks it.
 
-31
+28
 00:00:38,655 --> 00:00:39,865
 But sometimes the blast opens
 
-32
+29
 00:00:39,875 --> 00:00:40,818
 up lava.
 
-33
+30
 00:00:41,077 --> 00:00:42,080
 So drink a fire resistance
 
-34
+31
 00:00:42,090 --> 00:00:43,300
 potion first.
 
-35
+32
 00:00:43,490 --> 00:00:44,687
 Mine sixteen debris with a
 
-36
-00:00:44,697 --> 00:00:45,874
-diamond pickaxe and smelt
+33
+00:00:44,697 --> 00:00:46,384
+diamond pickaxe and smelt them.
 
-37
-00:00:45,884 --> 00:00:46,384
-them.
-
-38
+34
 00:00:46,950 --> 00:00:48,540
 Four scraps and four gold make
 
-39
+35
 00:00:48,550 --> 00:00:49,467
 one ingot.
 
-40
+36
 00:00:49,803 --> 00:00:51,260
 You made four. One for each
 
-41
+37
 00:00:51,270 --> 00:00:52,373
 piece of armor.
 
-42
+38
 00:00:52,637 --> 00:00:53,400
 Now you just need the
 
-43
-00:00:53,410 --> 00:00:54,160
-template, and it's in the
+39
+00:00:53,410 --> 00:00:54,953
+template, and it's in the bastion.
 
-44
-00:00:54,170 --> 00:00:54,953
-bastion.
-
-45
+40
 00:00:54,963 --> 00:00:55,986
 And Nando?
 
-46
-00:00:56,377 --> 00:00:57,140
-He found a bed in the
+41
+00:00:56,377 --> 00:00:57,920
+He found a bed in the Nether...
 
-47
-00:00:57,150 --> 00:00:57,920
-Nether...
-
-48
+42
 00:00:58,130 --> 00:00:59,363
 and went to sleep.
 
-49
+43
 00:00:59,950 --> 00:01:01,160
 Good night, Nando.

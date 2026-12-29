@@ -103,85 +103,65 @@ Bum. La roca desaparece y los
 escombros se quedan,
 
 27
-00:00:36,783 --> 00:00:38,053
-porque ni una explosión los
+00:00:36,783 --> 00:00:38,621
+porque ni una explosión los rompe.
 
 28
-00:00:38,063 --> 00:00:38,621
-rompe.
+00:00:38,631 --> 00:00:40,648
+Pero a veces la explosión abre lava.
 
 29
-00:00:38,631 --> 00:00:39,949
-Pero a veces la explosión abre
-
-30
-00:00:39,959 --> 00:00:40,648
-lava.
-
-31
 00:00:40,900 --> 00:00:42,290
 Así que toma antes una poción
 
-32
+30
 00:00:42,300 --> 00:00:43,534
 de resistencia al fuego.
 
-33
+31
 00:00:43,544 --> 00:00:44,905
 Pica dieciséis escombros con
 
-34
-00:00:44,915 --> 00:00:46,425
-pico de diamante y mételos al
+32
+00:00:44,915 --> 00:00:46,940
+pico de diamante y mételos al horno.
 
-35
-00:00:46,435 --> 00:00:46,940
-horno.
-
-36
+33
 00:00:46,950 --> 00:00:48,260
 Cuatro fragmentos y cuatro
 
-37
+34
 00:00:48,270 --> 00:00:49,640
 oros dan un lingote.
 
-38
+35
 00:00:49,810 --> 00:00:50,880
 Hiciste cuatro.
 
-39
-00:00:50,890 --> 00:00:52,000
-Uno por cada pieza de la
+36
+00:00:50,890 --> 00:00:52,620
+Uno por cada pieza de la armadura.
 
-40
-00:00:52,010 --> 00:00:52,620
-armadura.
-
-41
+37
 00:00:52,630 --> 00:00:53,660
 Ya solo falta el molde,
 
-42
+38
 00:00:53,670 --> 00:00:54,920
 que está en el bastión.
 
-43
+39
 00:00:54,963 --> 00:00:55,866
 ¿Y Nando?
 
-44
-00:00:56,390 --> 00:00:57,340
-Encontró una cama en el
+40
+00:00:56,390 --> 00:00:58,120
+Encontró una cama en el Nether...
 
-45
-00:00:57,350 --> 00:00:58,120
-Nether...
-
-46
+41
 00:00:58,130 --> 00:00:59,460
 y se fue a dormir.
 
-47
+42
 00:00:59,930 --> 00:01:01,380
 Buenas noches, Nando.

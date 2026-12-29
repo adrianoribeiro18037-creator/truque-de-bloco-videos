@@ -1,195 +1,167 @@
 1
-00:00:00,060 --> 00:00:01,497
-Te caíste de lo más ALTO del
+00:00:00,060 --> 00:00:02,100
+Te caíste de lo más ALTO del mundo.
 
 2
-00:00:01,507 --> 00:00:02,100
-mundo.
+00:00:02,110 --> 00:00:04,240
+Doscientos cincuenta y seis bloques.
 
 3
-00:00:02,110 --> 00:00:03,460
-Doscientos cincuenta y seis
+00:00:04,414 --> 00:00:06,565
+Tienes cinco segundos para no morir.
 
 4
-00:00:03,470 --> 00:00:04,240
-bloques.
+00:00:06,575 --> 00:00:08,399
+Primera idea: una bala de heno.
 
 5
-00:00:04,414 --> 00:00:05,923
-Tienes cinco segundos para no
-
-6
-00:00:05,933 --> 00:00:06,565
-morir.
-
-7
-00:00:06,575 --> 00:00:07,845
-Primera idea: una bala de
-
-8
-00:00:07,855 --> 00:00:08,399
-heno.
-
-9
 00:00:08,463 --> 00:00:09,560
 Quita el ochenta por ciento
 
-10
+6
 00:00:09,570 --> 00:00:10,360
 del daño.
 
-11
+7
 00:00:10,407 --> 00:00:11,557
 Pero aún quedan cincuenta...
 
-12
-00:00:11,567 --> 00:00:13,077
-y tú solo tienes veinte de
+8
+00:00:11,567 --> 00:00:13,588
+y tú solo tienes veinte de vida.
 
-13
-00:00:13,087 --> 00:00:13,588
-vida.
-
-14
+9
 00:00:13,604 --> 00:00:14,547
 Rebobina.
 
-15
+10
 00:00:14,557 --> 00:00:15,400
 Bloque de slime.
 
-16
+11
 00:00:15,410 --> 00:00:16,513
 ¡Cero daño!
 
-17
+12
 00:00:16,584 --> 00:00:17,747
 Solo que te lanza cincuenta
 
-18
+13
 00:00:17,757 --> 00:00:18,931
 bloques hacia arriba.
 
-19
+14
 00:00:18,941 --> 00:00:19,971
 Y en la segunda caída,
 
-20
+15
 00:00:19,981 --> 00:00:21,391
 no hay slime debajo.
 
-21
+16
 00:00:21,893 --> 00:00:22,885
 Rebobina otra vez.
 
-22
+17
 00:00:22,895 --> 00:00:24,205
 Cubo de agua. Si lo pones a
 
-23
+18
 00:00:24,215 --> 00:00:25,412
 tiempo, te salva.
 
-24
+19
 00:00:25,633 --> 00:00:27,179
 Ese lo conoce todo el mundo.
 
-25
-00:00:27,189 --> 00:00:28,585
-Pero ahora estás cayendo en el
+20
+00:00:27,189 --> 00:00:29,325
+Pero ahora estás cayendo en el Nether.
 
-26
-00:00:28,595 --> 00:00:29,325
-Nether.
-
-27
+21
 00:00:29,350 --> 00:00:30,460
 Allí el agua se evapora al
 
-28
+22
 00:00:30,470 --> 00:00:32,075
 instante. ¿Y ahora?
 
-29
+23
 00:00:32,085 --> 00:00:33,355
 Ahí entra el cubo que casi
 
-30
+24
 00:00:33,365 --> 00:00:35,268
 nadie usa: nieve en polvo.
 
-31
+25
 00:00:35,330 --> 00:00:37,100
 Caes dentro y no pierdes nada.
 
-32
+26
 00:00:37,110 --> 00:00:38,380
 Anula cualquier caída,
 
-33
+27
 00:00:38,390 --> 00:00:39,955
 y funciona hasta en el Nether.
 
-34
+28
 00:00:39,965 --> 00:00:41,254
 Y es fácil de conseguir.
 
-35
-00:00:41,264 --> 00:00:42,267
+29
+00:00:41,264 --> 00:00:42,266
 Deja un caldero donde esté
 
-36
+30
 00:00:42,276 --> 00:00:43,306
 nevando, espera a que se
 
-37
-00:00:43,316 --> 00:00:44,827
-llene, y recógela con el cubo
+31
+00:00:43,316 --> 00:00:45,553
+llene, y recógela con el cubo vacío.
 
-38
-00:00:44,837 --> 00:00:45,553
-vacío.
-
-39
+32
 00:00:45,703 --> 00:00:46,867
 ¿No tienes ningún cubo?
 
-40
+33
 00:00:46,877 --> 00:00:47,853
 Perla de Ender.
 
-41
+34
 00:00:47,863 --> 00:00:48,840
 Tírala al suelo antes de
 
-42
+35
 00:00:48,850 --> 00:00:50,120
 chocar, y solo pierdes dos
 
-43
+36
 00:00:50,130 --> 00:00:51,349
 corazones y medio.
 
-44
+37
 00:00:51,621 --> 00:00:53,158
 ¿Y Nando? Vio todo esto,
 
-45
+38
 00:00:53,168 --> 00:00:53,931
 agarró un cubo,
 
-46
+39
 00:00:53,941 --> 00:00:55,318
 y saltó de lo más alto del
 
-47
+40
 00:00:55,328 --> 00:00:57,018
 mundo. Muy confiado.
 
-48
+41
 00:00:57,119 --> 00:00:58,849
 Solo que era el cubo de lava.
 
-49
+42
 00:00:59,023 --> 00:01:00,486
 Nando... no.

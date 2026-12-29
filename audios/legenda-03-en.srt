@@ -3,193 +3,181 @@
 If someone steals your chest,
 
 2
-00:00:01,500 --> 00:00:02,450
-you already have DIAMOND
+00:00:01,500 --> 00:00:03,350
+you already have DIAMOND armor.
 
 3
-00:00:02,460 --> 00:00:03,350
-armor.
-
-4
 00:00:03,699 --> 00:00:04,569
 Theirs.
 
-5
+4
 00:00:04,737 --> 00:00:06,207
 Nando found a chest all alone
 
-6
+5
 00:00:06,217 --> 00:00:07,027
 in the woods.
 
-7
+6
 00:00:07,280 --> 00:00:08,832
 He didn't suspect a thing.
 
+7
+00:00:08,842 --> 00:00:10,707
+But this one's a trapped chest.
+
 8
-00:00:08,842 --> 00:00:09,925
-But this one's a trapped
-
-9
-00:00:09,935 --> 00:00:10,707
-chest.
-
-10
 00:00:10,717 --> 00:00:11,640
 While someone has it open,
 
-11
+9
 00:00:11,650 --> 00:00:13,431
 it sends a redstone signal.
 
-12
+10
 00:00:13,764 --> 00:00:15,034
 Under the chest goes a block,
 
-13
+11
 00:00:15,044 --> 00:00:15,915
 and next to the block,
 
-14
+12
 00:00:15,925 --> 00:00:17,322
 a redstone torch.
 
-15
+13
 00:00:17,943 --> 00:00:18,973
 The torch keeps the sticky
 
-16
+14
 00:00:18,983 --> 00:00:19,880
 pistons extended,
 
-17
+15
 00:00:19,890 --> 00:00:21,347
 and they are the floor.
 
-18
+16
 00:00:21,899 --> 00:00:22,982
 He opens the chest...
 
-19
+17
 00:00:22,992 --> 00:00:23,809
 the torch goes out,
 
-20
+18
 00:00:23,819 --> 00:00:24,822
 the pistons pull back,
 
-21
+19
 00:00:24,832 --> 00:00:26,474
 and the floor goes with them.
 
-22
+20
 00:00:26,484 --> 00:00:28,227
 But Nando's in full diamond.
 
-23
+21
 00:00:28,557 --> 00:00:30,060
 Does it help? Nope.
 
-24
+22
 00:00:30,070 --> 00:00:31,100
-Armor doesn't reduce fall
+Armor doesn't reduce fall damage.
 
-25
-00:00:31,110 --> 00:00:31,000
-damage.
-
-26
+23
 00:00:32,170 --> 00:00:32,960
 Without enchantments,
 
-27
+24
 00:00:32,970 --> 00:00:34,120
 twenty-three blocks is enough
 
-28
+25
 00:00:34,130 --> 00:00:34,933
 to kill.
 
-29
+26
 00:00:34,943 --> 00:00:36,080
 But with Feather Falling four,
 
-30
+27
 00:00:36,090 --> 00:00:37,967
 he survives up to forty-one.
 
-31
+28
 00:00:38,749 --> 00:00:40,156
 So dig forty-five.
 
-32
+29
 00:00:40,200 --> 00:00:41,160
 But if it all drops down
 
-33
+30
 00:00:41,170 --> 00:00:42,280
 there, you have to climb down
 
-34
+31
 00:00:42,290 --> 00:00:43,140
 to get it.
 
-35
+32
 00:00:43,350 --> 00:00:44,180
 So line the bottom with
 
-36
+33
 00:00:44,190 --> 00:00:46,213
 hoppers, connected to a chest.
 
-37
+34
 00:00:46,236 --> 00:00:47,079
 Helmet, chestplate,
 
-38
+35
 00:00:47,089 --> 00:00:48,419
 leggings, boots...
 
-39
+36
 00:00:49,110 --> 00:00:50,396
 all safely stored.
 
-40
+37
 00:00:50,406 --> 00:00:51,533
 And a smart thief?
 
-41
+38
 00:00:51,543 --> 00:00:52,467
 Look at the latch.
 
-42
+39
 00:00:52,477 --> 00:00:54,100
 On this chest, it's reddish.
 
-43
+40
 00:00:54,335 --> 00:00:55,925
 So leave it in a dark corner.
 
-44
+41
 00:00:55,935 --> 00:00:57,632
 Nando came to steal a chest...
 
-45
+42
 00:00:57,642 --> 00:00:59,007
 and left his clothes.
 
-46
-00:00:59,017 --> 00:01:00,447
+43
+00:00:59,017 --> 00:01:00,446
 And Nando? He respawned with
 
-47
-00:01:00,456 --> 00:01:02,047
+44
+00:01:00,456 --> 00:01:02,046
 nothing, saw another lonely
 
-48
+45
 00:01:02,056 --> 00:01:03,547
 chest... and ran for it.
 
-49
+46
 00:01:03,950 --> 00:01:05,720
 Nando... no.

@@ -119,89 +119,73 @@ rompes la tapa...
 y saltas.
 
 31
-00:00:38,469 --> 00:00:39,887
-Más de cien bloques de caída
+00:00:38,469 --> 00:00:40,332
+Más de cien bloques de caída libre.
 
 32
-00:00:39,897 --> 00:00:40,332
-libre.
-
-33
 00:00:40,342 --> 00:00:41,229
 En el último segundo,
 
-34
+33
 00:00:41,239 --> 00:00:42,315
 devuelves el agua.
 
-35
+34
 00:00:42,325 --> 00:00:43,815
 Caíste justo encima de él.
 
+35
+00:00:43,825 --> 00:00:45,560
+Les falta un solo bloque a los dos.
+
 36
-00:00:43,825 --> 00:00:45,255
-Les falta un solo bloque a los
-
-37
-00:00:45,265 --> 00:00:45,560
-dos.
-
-38
 00:00:45,570 --> 00:00:46,305
 Y en esta agua,
 
-39
+37
 00:00:46,315 --> 00:00:47,733
 los dos pican lento.
 
-40
+38
 00:00:47,743 --> 00:00:49,253
 Los dos no. Tu casco tiene
 
-41
+39
 00:00:49,263 --> 00:00:50,361
 Afinidad Acuática.
 
-42
+40
 00:00:50,371 --> 00:00:51,508
 Bajo el agua, tu pico de
 
-43
+41
 00:00:51,518 --> 00:00:52,708
 piedra supera al suyo de
 
-44
+42
 00:00:52,718 --> 00:00:53,607
 netherita.
 
+43
+00:00:53,617 --> 00:00:55,781
+¡Bedrock! Los diamantes son tuyos.
+
+44
+00:00:55,791 --> 00:00:57,877
+Solo que Nando trajo un cubo vacío.
+
 45
-00:00:53,617 --> 00:00:55,087
-¡Bedrock! Los diamantes son
-
-46
-00:00:55,097 --> 00:00:55,782
-tuyos.
-
-47
-00:00:55,791 --> 00:00:57,262
-Solo que Nando trajo un cubo
-
-48
-00:00:57,272 --> 00:00:57,877
-vacío.
-
-49
 00:00:57,887 --> 00:00:58,784
 Recoge el agua,
 
-50
+46
 00:00:58,794 --> 00:00:59,930
 va subiendo por ella...
 
-51
+47
 00:00:59,940 --> 00:01:01,272
 y te deja allá abajo.
 
-52
+48
 00:01:01,282 --> 00:01:02,914
 Entonces, ¿quién ganó?
