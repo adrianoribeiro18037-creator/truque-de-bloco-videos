@@ -1,0 +1,187 @@
+1
+00:00:00,103 --> 00:00:00,980
+There's a bomb under your
+
+2
+00:00:00,990 --> 00:00:03,400
+house. And it blows in sixty seconds.
+
+3
+00:00:03,805 --> 00:00:05,195
+Nando did it. That's three
+
+4
+00:00:05,205 --> 00:00:06,675
+hundred TNT in your floor.
+
+5
+00:00:06,685 --> 00:00:07,795
+Break them one by one?
+
+6
+00:00:07,805 --> 00:00:08,509
+No time.
+
+7
+00:00:08,519 --> 00:00:09,618
+So look at the circuit.
+
+8
+00:00:09,628 --> 00:00:11,017
+That hopper is the timer.
+
+9
+00:00:11,027 --> 00:00:11,995
+It holds a hundred fifty
+
+10
+00:00:12,005 --> 00:00:13,420
+items, and drops one every
+
+11
+00:00:13,430 --> 00:00:14,934
+zero point four seconds.
+
+12
+00:00:14,944 --> 00:00:16,200
+When it runs out...
+
+13
+00:00:16,210 --> 00:00:16,722
+boom.
+
+14
+00:00:16,732 --> 00:00:18,166
+First idea: cut the wire.
+
+15
+00:00:18,212 --> 00:00:19,234
+NO! That wire is what keeps
+
+16
+00:00:19,244 --> 00:00:20,527
+the torch off. Cut it,
+
+17
+00:00:20,537 --> 00:00:21,327
+the torch lights...
+
+18
+00:00:21,337 --> 00:00:22,974
+and the torch lights the TNT.
+
+19
+00:00:23,410 --> 00:00:24,147
+Break the hopper?
+
+20
+00:00:24,157 --> 00:00:25,427
+Same thing. No items,
+
+21
+00:00:25,437 --> 00:00:26,287
+no signal.
+
+22
+00:00:26,459 --> 00:00:27,422
+So do the opposite:
+
+23
+00:00:27,432 --> 00:00:28,862
+fill it! One stack of dirt,
+
+24
+00:00:28,872 --> 00:00:30,652
+and you gain twenty-five seconds.
+
+25
+00:00:31,392 --> 00:00:32,165
+But Nando heard you,
+
+26
+00:00:32,175 --> 00:00:33,460
+and he's coming down.
+
+27
+00:00:33,470 --> 00:00:34,420
+He opens the hopper,
+
+28
+00:00:34,430 --> 00:00:35,167
+takes your dirt,
+
+29
+00:00:35,177 --> 00:00:36,223
+and then some.
+
+30
+00:00:36,300 --> 00:00:37,193
+Ten items left.
+
+31
+00:00:37,203 --> 00:00:38,093
+Four seconds!
+
+32
+00:00:38,770 --> 00:00:39,840
+You put a lever right next to
+
+33
+00:00:39,850 --> 00:00:41,431
+the hopper... and flip it.
+
+34
+00:00:41,555 --> 00:00:43,225
+It stopped. A powered hopper
+
+35
+00:00:43,235 --> 00:00:45,239
+drops nothing. ONE item left.
+
+36
+00:00:45,249 --> 00:00:46,787
+Then Nando looks at the lever.
+
+37
+00:00:46,797 --> 00:00:48,233
+And you look at Nando.
+
+38
+00:00:48,274 --> 00:00:49,064
+If he flips it,
+
+39
+00:00:49,074 --> 00:00:49,944
+the TNT lights,
+
+40
+00:00:49,954 --> 00:00:51,384
+and in four seconds nobody
+
+41
+00:00:51,394 --> 00:00:52,599
+gets out of this basement.
+
+42
+00:00:52,609 --> 00:00:53,959
+They both climb the ladder.
+
+43
+00:00:53,969 --> 00:00:56,070
+Backwards. Very slowly.
+
+44
+00:00:56,159 --> 00:00:57,120
+The worst part:
+
+45
+00:00:57,130 --> 00:00:58,400
+you could've stopped it all by
+
+46
+00:00:58,410 --> 00:00:59,935
+breaking just ONE piece.
+
+47
+00:00:59,945 --> 00:01:01,075
+Did you see which?

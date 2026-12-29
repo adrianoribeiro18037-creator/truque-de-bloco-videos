@@ -1,0 +1,171 @@
+1
+00:00:00,103 --> 00:00:01,460
+Hay una bomba bajo tu casa.
+
+2
+00:00:01,470 --> 00:00:03,400
+Y explota en sesenta segundos.
+
+3
+00:00:03,685 --> 00:00:05,568
+Fue Nando. Son trescientas TNT
+
+4
+00:00:05,578 --> 00:00:07,355
+en tu piso. ¿Romperlas una por
+
+5
+00:00:07,365 --> 00:00:08,463
+una? No hay tiempo.
+
+6
+00:00:08,473 --> 00:00:09,450
+Mira el circuito.
+
+7
+00:00:09,460 --> 00:00:10,783
+Esa tolva es el reloj.
+
+8
+00:00:10,793 --> 00:00:12,223
+Tiene ciento cincuenta ítems,
+
+9
+00:00:12,233 --> 00:00:13,570
+y cae uno cada cero coma
+
+10
+00:00:13,580 --> 00:00:14,809
+cuatro segundos.
+
+11
+00:00:14,819 --> 00:00:15,965
+Cuando se vacíe...
+
+12
+00:00:15,975 --> 00:00:16,872
+adiós.
+
+13
+00:00:16,882 --> 00:00:18,505
+Primera idea: cortar el cable.
+
+14
+00:00:18,515 --> 00:00:19,545
+¡NO! Ese cable mantiene
+
+15
+00:00:19,555 --> 00:00:20,558
+apagada la antorcha.
+
+16
+00:00:20,568 --> 00:00:21,918
+Si lo cortas, se enciende...
+
+17
+00:00:21,928 --> 00:00:23,437
+y ella enciende la TNT.
+
+18
+00:00:23,447 --> 00:00:24,336
+¿Romper la tolva?
+
+19
+00:00:24,346 --> 00:00:25,456
+Da igual. Sin ítems,
+
+20
+00:00:25,466 --> 00:00:26,403
+no hay señal.
+
+21
+00:00:26,459 --> 00:00:27,269
+Haz lo contrario:
+
+22
+00:00:27,279 --> 00:00:28,869
+¡llénala! Un stack de tierra,
+
+23
+00:00:28,879 --> 00:00:30,739
+y ganas veinticinco segundos.
+
+24
+00:00:31,392 --> 00:00:32,352
+Pero Nando te oyó,
+
+25
+00:00:32,362 --> 00:00:33,460
+y viene bajando.
+
+26
+00:00:33,470 --> 00:00:34,900
+Abre la tolva, saca tu tierra,
+
+27
+00:00:34,910 --> 00:00:36,053
+y un poco más.
+
+28
+00:00:36,276 --> 00:00:37,346
+Quedan diez ítems.
+
+29
+00:00:37,356 --> 00:00:38,633
+¡Cuatro segundos!
+
+30
+00:00:38,770 --> 00:00:39,693
+Pones una palanca al lado de
+
+31
+00:00:39,703 --> 00:00:41,503
+la tolva... y la activas.
+
+32
+00:00:41,684 --> 00:00:43,197
+Paró. Una tolva con energía no
+
+33
+00:00:43,207 --> 00:00:45,239
+suelta nada. Quedó UN ítem.
+
+34
+00:00:45,249 --> 00:00:46,679
+Nando mira la palanca.
+
+35
+00:00:46,689 --> 00:00:48,144
+Y tú miras a Nando.
+
+36
+00:00:48,154 --> 00:00:49,584
+Si la apaga, la TNT se
+
+37
+00:00:49,594 --> 00:00:51,184
+enciende, y en cuatro segundos
+
+38
+00:00:51,194 --> 00:00:52,718
+nadie sale de este sótano.
+
+39
+00:00:52,728 --> 00:00:54,051
+Los dos suben la escalera.
+
+40
+00:00:54,061 --> 00:00:56,110
+De espaldas. Muy despacio.
+
+41
+00:00:56,120 --> 00:00:57,870
+Y lo peor: podías desarmarlo
+
+42
+00:00:57,880 --> 00:00:59,925
+todo rompiendo UNA sola pieza.
+
+43
+00:00:59,935 --> 00:01:00,945
+¿Viste cuál?
