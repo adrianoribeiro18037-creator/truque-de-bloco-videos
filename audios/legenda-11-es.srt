@@ -1,0 +1,147 @@
+1
+00:00:00,103 --> 00:00:01,540
+¡Tu casa se está quemando!
+
+2
+00:00:01,550 --> 00:00:02,847
+Apagas uno de un golpe...
+
+3
+00:00:02,857 --> 00:00:04,077
+y se prenden tres.
+
+4
+00:00:04,087 --> 00:00:05,706
+¡Échale agua! Mojaste la
+
+5
+00:00:05,776 --> 00:00:07,126
+pared. Pero el fuego ya saltó
+
+6
+00:00:07,136 --> 00:00:07,851
+al techo.
+
+7
+00:00:07,861 --> 00:00:09,101
+¡Entonces rompe el techo antes
+
+8
+00:00:09,111 --> 00:00:10,581
+de que llegue! Pasa por encima
+
+9
+00:00:10,591 --> 00:00:11,386
+del hueco.
+
+10
+00:00:11,396 --> 00:00:13,567
+No hay tiempo. Se va a quemar todo.
+
+11
+00:00:13,577 --> 00:00:14,934
+Y haces lo peor que se puede
+
+12
+00:00:14,944 --> 00:00:16,640
+hacer: das la vuelta...
+
+13
+00:00:16,651 --> 00:00:17,587
+y corres.
+
+14
+00:00:17,597 --> 00:00:18,305
+Es que en Java,
+
+15
+00:00:18,315 --> 00:00:19,510
+el fuego solo se propaga con
+
+16
+00:00:19,520 --> 00:00:20,510
+un jugador cerca.
+
+17
+00:00:20,520 --> 00:00:21,626
+A más de ciento veintiocho
+
+18
+00:00:21,636 --> 00:00:23,008
+bloques, se detiene.
+
+19
+00:00:23,018 --> 00:00:23,775
+Corres, corres,
+
+20
+00:00:23,785 --> 00:00:25,113
+corres... ¡listo!
+
+21
+00:00:25,123 --> 00:00:27,375
+Miras atrás. Y sigue ardiendo.
+
+22
+00:00:27,385 --> 00:00:28,842
+¿Cómo? ¡Si no hay nadie ahí!
+
+23
+00:00:28,883 --> 00:00:30,393
+Sí hay. Estaba en la ventana
+
+24
+00:00:30,403 --> 00:00:31,448
+desde el principio.
+
+25
+00:00:31,458 --> 00:00:33,181
+Nando. Asando un pollo.
+
+26
+00:00:33,191 --> 00:00:35,056
+En la chimenea que ÉL hizo.
+
+27
+00:00:35,066 --> 00:00:36,370
+Y mientras él siga ahí,
+
+28
+00:00:36,380 --> 00:00:37,388
+tu casa arde.
+
+29
+00:00:37,398 --> 00:00:38,312
+Gritas en el chat:
+
+30
+00:00:38,322 --> 00:00:40,300
+¡SAL DE AHÍ! Sale corriendo...
+
+31
+00:00:40,310 --> 00:00:41,562
+y el fuego se congela.
+
+32
+00:00:41,572 --> 00:00:42,646
+Quedó media casa.
+
+33
+00:00:42,656 --> 00:00:44,197
+Ahora solo hay que volver con agua.
+
+34
+00:00:44,207 --> 00:00:45,240
+Nando ya se adelantó,
+
+35
+00:00:45,250 --> 00:00:46,185
+con un balde en la mano,
+
+36
+00:00:46,195 --> 00:00:46,906
+para ayudar.
+
+37
+00:00:46,916 --> 00:00:48,723
+Nando... eso es lava.

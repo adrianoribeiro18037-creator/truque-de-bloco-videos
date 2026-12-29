@@ -1,0 +1,151 @@
+1
+00:00:00,103 --> 00:00:01,540
+Your house is on fire!
+
+2
+00:00:01,550 --> 00:00:02,447
+You punch one out...
+
+3
+00:00:02,457 --> 00:00:03,760
+and three more light up.
+
+4
+00:00:04,190 --> 00:00:05,647
+Throw water! The wall's wet.
+
+5
+00:00:05,657 --> 00:00:06,847
+But the fire already jumped to
+
+6
+00:00:06,857 --> 00:00:07,587
+the roof.
+
+7
+00:00:07,790 --> 00:00:08,687
+So break the roof before it
+
+8
+00:00:08,697 --> 00:00:10,007
+gets there! It goes right over
+
+9
+00:00:10,017 --> 00:00:10,747
+the gap.
+
+10
+00:00:11,264 --> 00:00:12,191
+There's no time.
+
+11
+00:00:12,201 --> 00:00:13,575
+It's all gonna burn.
+
+12
+00:00:13,585 --> 00:00:14,802
+So you do the worst thing
+
+13
+00:00:14,952 --> 00:00:16,462
+possible: you turn around...
+
+14
+00:00:16,472 --> 00:00:17,516
+and run.
+
+15
+00:00:17,526 --> 00:00:18,916
+See, in Java, fire only
+
+16
+00:00:18,927 --> 00:00:20,423
+spreads with a player nearby.
+
+17
+00:00:20,433 --> 00:00:20,956
+Past a hundred and
+
+18
+00:00:20,966 --> 00:00:21,676
+twenty-eight blocks,
+
+19
+00:00:21,686 --> 00:00:22,740
+it stops.
+
+20
+00:00:22,750 --> 00:00:23,953
+You run, run, run...
+
+21
+00:00:23,963 --> 00:00:24,863
+made it!
+
+22
+00:00:25,120 --> 00:00:27,223
+You look back. And it's still burning.
+
+23
+00:00:27,233 --> 00:00:28,897
+What? There's nobody there!
+
+24
+00:00:28,907 --> 00:00:30,200
+There is. He's been at the
+
+25
+00:00:30,210 --> 00:00:31,415
+window since the start.
+
+26
+00:00:31,425 --> 00:00:33,308
+Nando. Roasting a chicken.
+
+27
+00:00:33,318 --> 00:00:35,023
+In the fireplace HE built.
+
+28
+00:00:35,033 --> 00:00:36,257
+And as long as he's in there,
+
+29
+00:00:36,267 --> 00:00:37,365
+your house burns.
+
+30
+00:00:37,375 --> 00:00:38,325
+You yell in chat:
+
+31
+00:00:38,335 --> 00:00:39,978
+GET OUT! He runs out...
+
+32
+00:00:39,988 --> 00:00:41,300
+and the fire freezes.
+
+33
+00:00:41,310 --> 00:00:42,287
+Half a house left.
+
+34
+00:00:42,297 --> 00:00:43,807
+Now just come back with water.
+
+35
+00:00:43,926 --> 00:00:45,117
+Nando already ran ahead,
+
+36
+00:00:45,127 --> 00:00:45,809
+bucket in hand,
+
+37
+00:00:45,819 --> 00:00:46,622
+to help.
+
+38
+00:00:46,632 --> 00:00:48,401
+Nando... that's lava.
